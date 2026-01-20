@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+</head>
+<body>
+    <h1>Contact Us</h1>
+    <form>
+        <div>
+            Full Name:
+            <input type="text" id="fullname" name="fullname">
+        </div>
+        <div>
+            Email:
+            <input type="email" id="email" name="email" required>
+        </div>
+        <div>
+            Phone Number:
+            <input type="tel" id="phone" name="phone" minlength="10" maxlength="10" placeholder="1234567890">
+        </div>
+        <div>
+            Subject:
+            <select id="subject" name="subject" required>
+                <option value="">--Select--</option>
+                <option value="general">General Inquiry</option>
+                <option value="support">Support</option>
+                <option value="feedback">Feedback</option>
+            </select>
+        </div>
+        <div>
+            Message:
+            <textarea id="message" name="message" required minlength="10" maxlength="50"></textarea>
+        </div>
+        <div>
+            <button type="submit">Submit</button>
+        </div>
